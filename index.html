@@ -172,7 +172,7 @@
 /* RASTRO CARRIER · interfaz operativa azul */
 :root,:root[data-theme="dark"]{--bg:#06152b;--panel:#0c2341;--panel-2:#102d50;--line:#2c5077;--line-soft:#1d3a5d;--ink:#ecf4ff;--ink-muted:#b0c5df;--amber:#58c7ff;--amber-dim:#2799d2;--teal:#62d7bb;--rust:#ff9c9c;color-scheme:dark}
 :root[data-theme="light"]{--bg:#edf4fc;--panel:#fff;--panel-2:#e5effb;--line:#acc4df;--line-soft:#cdddee;--ink:#112c4a;--ink-muted:#466480;--amber:#005eaa;--amber-dim:#1976b7;--teal:#126b58;--rust:#a6293d;color-scheme:light}
-.shell{max-width:1240px}.brand-logo{width:156px;height:124px;object-fit:contain;background:#000d35;border-radius:14px}.top{background:linear-gradient(110deg,var(--panel),var(--bg));padding:20px;border-radius:16px}.hero,section{scroll-margin-top:20px}section{margin-bottom:26px}.btn{min-height:40px;border-radius:8px}.btn.primary{background:#0878bb;color:#fff;border-color:#3ebbf4}.quicknav{gap:8px;flex-wrap:wrap}.quicknav a{background:var(--panel);padding:8px 12px;border-radius:8px}textarea{min-height:150px}input:focus,textarea:focus,select:focus{outline:2px solid var(--amber);outline-offset:2px}.parsed .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.review-note{padding:12px;border-left:3px solid var(--amber);background:var(--panel-2);white-space:pre-wrap}.entry details{margin:12px 0}.entry pre{white-space:pre-wrap;overflow-wrap:anywhere;max-height:300px;overflow:auto}.entry p{white-space:pre-wrap}.credit{text-align:right;margin-top:14px;font-size:11px;color:var(--ink-muted)}dialog{width:min(1000px,95vw);max-height:92vh;background:var(--panel);color:var(--ink);border:1px solid var(--line);border-radius:12px}dialog::backdrop{background:#000a}#reportFrame{width:100%;height:70vh;border:0;background:white}.dialog-actions{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}@media(max-width:600px){.brand-logo{width:100px;height:80px}.parsed .grid{grid-template-columns:1fr}.top{padding:12px}}@media print{.quicknav,dialog,.credit{display:none!important}}
+.shell{max-width:1240px}.brand-logo{width:156px;height:124px;object-fit:contain;background:#000d35;border-radius:14px}.top{background:linear-gradient(110deg,var(--panel),var(--bg));padding:20px;border-radius:16px}.hero,section{scroll-margin-top:20px}section{margin-bottom:26px}.btn{min-height:40px;border-radius:8px}.btn.primary{background:#0878bb;color:#fff;border-color:#3ebbf4}.quicknav{gap:8px;flex-wrap:wrap}.quicknav a{background:var(--panel);padding:8px 12px;border-radius:8px}textarea{min-height:150px}input:focus,textarea:focus,select:focus{outline:2px solid var(--amber);outline-offset:2px}.parsed .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.review-note{padding:12px;border-left:3px solid var(--amber);background:var(--panel-2);white-space:pre-wrap}.entry details{margin:12px 0}.entry pre{white-space:pre-wrap;overflow-wrap:anywhere;max-height:300px;overflow:auto}.entry p{white-space:pre-wrap}.guide{margin:14px 0 0;padding:14px 16px;background:var(--panel-2);border:1px solid var(--amber-dim);border-left:4px solid var(--amber);border-radius:8px;font-size:14px}.guide h3{margin:0 0 8px;font-size:15px;color:var(--amber)}.guide ol{margin:0;padding-left:22px}.guide li{margin:7px 0}.guide li::marker{color:var(--amber);font-weight:700}.guide p{margin:10px 0 0;padding-top:10px;border-top:1px solid var(--line);font-size:13px;color:var(--ink-muted)}@media print{.guide{display:none}}.log-form input,.log-form textarea{min-width:0;max-width:100%}.sources{grid-template-columns:repeat(auto-fill,minmax(min(270px,100%),1fr))}.dgroups{grid-template-columns:repeat(auto-fill,minmax(min(300px,100%),1fr))}.log-form select{max-width:100%}.card-head{flex-wrap:wrap}.card,.dgroup{min-width:0}.pick{margin-top:6px}.pick .btn{min-height:32px;text-align:left;overflow-wrap:anywhere}.credit{text-align:right;margin-top:14px;font-size:11px;color:var(--ink-muted)}dialog{width:min(1000px,95vw);max-height:92vh;background:var(--panel);color:var(--ink);border:1px solid var(--line);border-radius:12px}dialog::backdrop{background:#000a}#reportFrame{width:100%;height:70vh;border:0;background:white}.dialog-actions{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}@media(max-width:600px){.brand-logo{width:100px;height:80px}.parsed .grid{grid-template-columns:1fr}.top{padding:12px}}@media print{.quicknav,dialog,.credit{display:none!important}}
 </style>
 </head>
 <body>
@@ -216,19 +216,25 @@
         <a class="btn primary" id="reatGo" href="#" target="_blank" rel="noopener noreferrer">Copiar y abrir REAT →</a>
       </div>
       <div class="chips" id="plateChips"></div>
-      <ol class="steps">
-        <li>Pulse <b>Copiar y abrir REAT</b>: la matrícula queda en el portapapeles y se abre el registro oficial.</li>
-        <li>En REAT elija la consulta de <b>vehículos</b>, identificación por <b>matrícula</b>, pegue y consulte.</li>
-        <li>Si el vehículo está adscrito, seleccione todo el resultado (texto), cópielo y péguelo abajo.</li>
-        <li>Si es semirremolque o no aparece, pivote por la <b>cabeza tractora</b> o por la rotulación (sección 05).</li>
-      </ol>
+      <div class="guide" role="note" aria-labelledby="guideTitle">
+        <h3 id="guideTitle">Cómo consultar REAT y generar el informe</h3>
+        <ol>
+          <li><b>Copie la matrícula.</b> Escríbala arriba y pulse <b>Copiar y abrir REAT</b>. Se copia y se abre el registro oficial en otra pestaña.</li>
+          <li><b>Cambie el tipo de consulta.</b> REAT se abre en «Autorizaciones». En «Tipo de consulta», marque <b>Vehículo</b>. En «Tipo de identificación» quedará marcada <b>Matrícula</b>.</li>
+          <li><b>Consulte.</b> Pegue la matrícula en el campo <b>Matrícula</b> y pulse <b>Consultar</b>.</li>
+          <li><b>Copie el resultado completo.</b> Seleccione desde <b>«Datos del titular»</b> hasta el <b>último dato del vehículo</b>, incluida la autorización, y cópielo. En ordenador: arrastre con el ratón y pulse Ctrl+C. En móvil: mantenga pulsado el texto, extienda la selección y toque Copiar.</li>
+          <li><b>Péguelo aquí debajo.</b> Los datos se separan solos, aunque el texto aparezca todo junto. Revise los campos.</li>
+          <li><b>Genere el informe.</b> Pulse <b>Confirmar y ver informe</b>.</li>
+        </ol>
+        <p><b>Sin resultados:</b> copie y pegue el mensaje de REAT para dejar constancia. Si es un semirremolque, consulte la matrícula de la cabeza tractora.</p>
+      </div>
 
       <div class="paste-box">
         <label for="reatPaste" class="note">Resultado de REAT (pegar texto)</label>
         <textarea id="reatPaste" placeholder="Pegue aquí el texto copiado de la ficha de REAT…"></textarea>
         <div class="row" style="margin-top:8px">
           <button class="btn" id="parseBtn" type="button">1 · Analizar texto REAT</button>
-          <span class="note">Extracción local y heurística: revise antes de volcar.</span>
+          <span class="note">Se analiza solo al pegar, sin salir del navegador. Revise antes de confirmar.</span>
         </div>
         <div class="parsed" id="parsed">
 <p class="review-note" id="parseStatus" role="status"></p>
@@ -239,7 +245,9 @@
 <div class="field"><label for="pMatricula">Matrícula</label><input id="pMatricula"></div>
 <div class="field"><label for="pDomicilio">Domicilio</label><input id="pDomicilio"></div>
 <div class="field"><label for="pClase">Clase de autorización</label><input id="pClase"></div>
+<div class="field"><label for="pTelefono">Teléfono</label><input id="pTelefono" inputmode="tel"></div>
           </div>
+          <p class="review-note" id="parseExtra" style="display:none"></p>
           <button class="btn primary" id="applyParsed" type="button">2 · Confirmar datos y registrar consulta</button> <button class="btn" id="reatReport" type="button">Confirmar y ver informe</button>
         </div>
       </div>
@@ -415,8 +423,8 @@ const AUT_TYPE = { MDP:"Mercancías · servicio público · pesados", MDL:"Merca
 /* ---------- Normalización y análisis ---------- */
 function normalize(k, v){
   v = String(v || "").trim();
-  if (k === "matricula" || k === "nif") return v.toUpperCase().replace(/[\s\-·.\/]/g, "");
-  if (k === "autorizacion") return v.toUpperCase().replace(/\s+/g, "");
+  if (k === "matricula" || k === "nif") return v.toUpperCase().replace(/[\s\-\u2010-\u2015·.\/]/g, "");
+  if (k === "autorizacion") return v.toUpperCase().replace(/[\s\-\u2010-\u2015]+/g, "");
   if (k === "dominio") { v = v.toLowerCase(); if (v.includes("@")) v = v.split("@").pop(); return v.replace(/^[a-z]+:\/\//, "").replace(/^www\./, "").replace(/[\/?#].*$/, ""); }
   if (k === "telefono") return v.replace(/[^\d+]/g, "");
   return v.replace(/\s+/g, " ");
@@ -511,14 +519,20 @@ function addTrace(action, target, query){
 function toast(msg){ const t = $("toast"); t.textContent = msg; t.classList.add("show"); clearTimeout(toast._t); toast._t = setTimeout(() => t.classList.remove("show"), 2600); }
 const fmtTime = ts => { const d = new Date(ts); return isNaN(d) ? "—" : new Intl.DateTimeFormat("es-ES", { dateStyle:"short", timeStyle:"medium" }).format(d); };
 const iso = ts => { const d = new Date(ts); return isNaN(d) ? "—" : d.toISOString(); };
-function copyNow(text){
-  if (!text) return;
-  if (navigator.clipboard && window.isSecureContext) { navigator.clipboard.writeText(text).catch(() => legacyCopy(text)); }
-  else legacyCopy(text);
+// La copia se hace de forma síncrona, antes de que se abra otra pestaña y la página pierda el foco.
+function copyNow(text, quiet){
+  if (!text) return false;
+  const ok = legacyCopy(text);
+  if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(text).catch(() => { if (!ok && !quiet) toast("El navegador ha bloqueado el portapapeles. Copie el dato a mano."); });
+  return ok;
 }
 function legacyCopy(text){
-  const ta = document.createElement("textarea"); ta.value = text; ta.setAttribute("readonly", ""); ta.style.position = "fixed"; ta.style.opacity = "0";
-  document.body.append(ta); ta.select(); try { document.execCommand("copy"); } catch(e){} ta.remove();
+  const prev = document.activeElement, ta = document.createElement("textarea"); let ok = false;
+  ta.value = text; ta.setAttribute("readonly", ""); ta.style.cssText = "position:fixed;top:0;left:0;width:1px;height:1px;min-height:0;padding:0;border:0;opacity:0;font-size:16px";
+  document.body.append(ta); ta.focus({ preventScroll:true }); ta.select(); ta.setSelectionRange(0, text.length);
+  try { ok = document.execCommand("copy"); } catch(e){}
+  ta.remove(); if (prev && prev.focus) prev.focus({ preventScroll:true });
+  return ok;
 }
 async function sha256(data){
   if (!(window.crypto && crypto.subtle)) return null;
@@ -570,7 +584,7 @@ function renderSources(){
     const act = el("div", "actions");
     const a = el("a", "btn", val ? "Copiar y abrir →" : "Abrir →");
     a.href = s.dyn ? s.dyn(f) : s.url; a.target = "_blank"; a.rel = "noopener noreferrer";
-    a.addEventListener("click", () => { const v = sourceValue(s, getFields()); if (v) { copyNow(v); toast("Copiado: " + v); } addTrace("apertura", s.id, v); });
+    a.addEventListener("click", () => { const v = sourceValue(s, getFields()); if (v && copyNow(v)) toast("Copiado: " + v); addTrace("apertura", s.id, v); });
     act.append(a);
     const reg = el("button", "btn ghost sm", "Registrar resultado"); reg.type = "button";
     reg.addEventListener("click", () => { $("entrySource").value = s.id; $("entryUrl").value = ""; $("entryText").focus(); $("cuaderno").scrollIntoView({ behavior:"smooth" }); });
@@ -788,77 +802,300 @@ async function exportWithHash(content, ext, type){
 }
 
 /* ---------- Extracción del resultado de REAT ---------- */
-// Parse only recognized labels. Preserve uncertain values in the source text.
-function parseReat(t){
-  const clean=String(t||"").replace(/\r\n?/g,"\n").replace(/\u00a0/g," ").replace(/[\u200B-\u200D\uFEFF]/g,"");
-  const norm=v=>v.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/\s*\/\s*/g," / ").replace(/[.:º°ª]/g,"").replace(/\s+/g," ").trim();
-  const aliases={titular:["nombre / razon social","nombre y apellidos o razon social","nombre y apellidos / razon social","nombre y apellidos","nombre o razon social","razon social","denominacion social","titular de la autorizacion","nombre del titular","titular","nombre","denominacion","empresa"],nif:["nif / cif","nif/cif","nif / nie","nif del titular","identificacion fiscal","documento de identificacion","nif","cif","nie"],aut:["numero de autorizacion","numero autorizacion","n de autorizacion","n autorizacion","num autorizacion","autorizacion","numero","n"],matricula:["matricula del vehiculo","matricula"],domicilio:["domicilio social","domicilio","direccion"],clase:["clase de autorizacion","tipo de autorizacion","clase","tipo"],municipio:["municipio","poblacion","localidad"],provincia:["provincia"],cp:["codigo postal","cp"],estado:["estado de la autorizacion","estado","situacion"],fecha:["fecha de validez","fecha de caducidad","fecha de visado","validez","caducidad"]};
-  const lookup=new Map(Object.entries(aliases).flatMap(([k,vs])=>vs.map(v=>[norm(v),k])));
-  const key=v=>lookup.get(norm(v));
-  const values={};const add=(k,v)=>{v=String(v||"").trim();if(!v||key(v))return;(values[k]??=[]).push(v)};
-  const lines=clean.split("\n").map(x=>x.trim()).filter(Boolean);
-  const rows=lines.map(x=>x.split(/\t+|\s*\|\s*| {2,}/).map(x=>x.trim()).filter(Boolean));
-  const consumed=new Set();
-  // Horizontal tables: complete header row followed by one or more data rows.
-  rows.forEach((cells,i)=>{
-    if(cells.length<2||!cells.every(key))return;
-    for(let j=i+1;j<rows.length&&rows[j].length===cells.length&&!rows[j].some(key);j++){
-      cells.forEach((c,n)=>add(key(c),rows[j][n]));consumed.add(j);
-    }consumed.add(i);
-  });
-  for(let i=0;i<lines.length;i++){
-    if(consumed.has(i))continue;
-    const cells=rows[i];
-    if(cells.length===2&&key(cells[0])){add(key(cells[0]),cells[1]);continue;}
-    const colon=lines[i].match(/^([^:=]+)[:=]\s*(.*)$/);
-    if(colon&&key(colon[1])&&colon[2]){add(key(colon[1]),colon[2]);continue;}
-    const k=key(lines[i]);
-    if(k){
-      // Vertical header block followed by vertical value block.
-      let end=i;while(end<lines.length&&key(lines[end]))end++;
-      const count=end-i;
-      if(count>1&&lines.slice(end,end+count).length===count&&lines.slice(end,end+count).every(v=>!key(v)&&!/^.*?:/.test(v))){
-        for(let n=0;n<count;n++)add(key(lines[i+n]),lines[end+n]);i=end+count-1;
-      }else if(count===1&&lines[i+1]&&!key(lines[i+1])&&!/^.*?:/.test(lines[i+1])){add(k,lines[++i]);}
-      continue;
+// Etiquetas de la ficha (sin tildes). Se elige siempre la más larga, de modo que
+// «Domicilio del establecimiento» o «Tipo de empresa» no se confundan con «Domicilio» o «Tipo».
+const REAT_LABELS = [
+  ["nif", "(?:n\\.?i\\.?f\\.?|c\\.?i\\.?f\\.?|n\\.?i\\.?e\\.?|d\\.?n\\.?i\\.?)(?:\\s*[\\/-]\\s*(?:nif|cif|nie|dni))*(?:\\s+del?\\s+(?:la\\s+)?(?:titular|empresa))?"],
+  ["nif", "(?:numero de |codigo de )?identificacion fiscal"], ["nif", "documento de identificacion"],
+  ["titular", "nombre(?:\\s+y\\s+apellidos)?(?:\\s*(?:\\/|\\bo\\b)\\s*(?:razon|denominacion)\\s+social)?(?:\\s+del?\\s+(?:la\\s+)?(?:titular|empresa))?"],
+  ["titular", "apellidos y nombre"], ["titular", "razon social"], ["titular", "denominacion(?: social)?"], ["titular", "titular(?: de la autorizacion)?"], ["titular", "empresa"],
+  ["aut", "(?:n[º°o]?|num(?:ero)?|codigo)?\\.?\\s*(?:de\\s+(?:la\\s+)?)?autorizacion"], ["aut", "numero"], ["aut", "n[º°]"],
+  ["tipo", "tipo(?: de (?:la )?autorizacion)?"], ["clase", "clase(?: de (?:la )?autorizacion)?"],
+  ["tipoEmpresa", "tipo de (?:empresa|titular|persona)"], ["tipoEmpresa", "forma juridica"],
+  ["tipoVehiculo", "(?:tipo|clase) (?:de |del )?vehiculo"],
+  ["matricula", "matriculas?(?: del vehiculo| actual)?"],
+  ["domicilio", "domicilio(?: del establecimiento| del titular| social| fiscal| de la autorizacion| de la empresa)?"], ["domicilio", "direccion"],
+  ["localidad", "(?:localidad|municipio|poblacion)\\s*[\\/-]\\s*provincia"],
+  ["municipio", "municipio|localidad|poblacion"], ["provincia", "provincia"], ["cp", "codigo postal|c\\.?\\s?p\\.?"],
+  ["validez", "(?:f\\.?|fecha)\\s*(?:de\\s+)?(?:fin\\s+(?:de\\s+)?)?(?:validez|caducidad)"], ["validez", "valid[ao] hasta|validez|caducidad"],
+  ["aprobacion", "(?:f\\.?|fecha)\\s*(?:de\\s+)?aprobacion"], ["matriculacion", "(?:f\\.?|fecha)\\s*(?:de\\s+)?(?:1ª\\s*|primera\\s+)?matriculacion"],
+  ["adscripcion", "(?:f\\.?|fecha)\\s*(?:de\\s+)?adscripcion"], ["otro", "(?:f\\.|fecha)\\s*(?:de\\s+)?[a-z]+"],
+  ["telefono", "telefonos?(?: de contacto)?|tel\\.?|tfno\\.?"],
+  ["estado", "estado(?: de la autorizacion)?|situacion"], ["observaciones", "observaciones"], ["ambito", "ambito"],
+  ["gestor", "gestor(?:es)?(?: de transporte)?"], ["otro", "marca(?: y modelo)?|modelo|bastidor|plazas|m\\.?m\\.?a\\.?|tara|carga util"]
+].map(([k, src]) => [k, new RegExp("(?:" + src + ")(?![a-z0-9])", "y")]);
+const REAT_CODES = "MDPE|MDLE|MDP|MDL|MPCE|MPC|VDE|VPCE|VPC|VTC|VSE|VD|VT|OTE|OT";
+const REAT_UI = /^(?:consultar|limpiar|volver|imprimir|buscar|aceptar|salir|cerrar|inicio|nueva consulta|ver detalle|detalle|siguiente|anterior)$/;
+const reatFold = s => s.replace(/[\u00c0-\u024f]/g, c => c.normalize("NFD")[0]).toLowerCase();
+const PLATE_G = new RegExp("(?<![A-Z0-9])(?:[REHPSV][ -]?)?\\d{4}[ -]?[" + PLATE_LETTERS + "]{3}(?![A-Z0-9])", "g");
+function plainPlate(v){ return normalize("matricula", v); }
+
+// Validadores por contenido: ningún valor entra en un campo que no le corresponde.
+const REAT_VALUE = {
+  nif(v){
+    const n = normalize("nif", v).replace(/^ES(?=[A-Z0-9]{9}$)/, "");
+    if (/^(?:[A-Z]\d{7}[0-9A-Z]|\d{8}[A-Z])$/.test(n)) return { full:n };
+    if (/^[0-9A-Z*]{4,15}$/.test(n) && n.includes("*") && /\d/.test(n)) return { partial:n };
+    if (/^[0-9A-Z]{5,15}$/.test(n) && /\d{3}/.test(n)) return { full:n };
+    return null;
+  },
+  matricula(v){
+    const u = v.toUpperCase(), found = [...u.matchAll(PLATE_G)].map(m => plainPlate(m[0]));
+    if (found.length) return { list:found, type:u.replace(PLATE_G, "").replace(/^[\s·,;|()\-]+|[\s·,;|()\-]+$/g, "") };
+    const first = u.split(/\s+[·\-]\s+|\s*[·,;(]\s*/)[0], old = first.match(/^([A-Z]{1,2})[ -]?(\d{4})[ -]?([A-Z]{0,2})$/), p = plainPlate(first);
+    if ((old && OLD_PROV[old[1]]) || (/^[A-Z0-9]{4,10}$/.test(p) && /\d/.test(p) && /[A-Z]/.test(p))) return { list:[p], type:u.slice(first.length).replace(/^[\s·,;(\-]+|[\s)]+$/g, "") };
+    return null;
+  },
+  aut(v){
+    if (/^\d{1,2}[-\/.]\d{1,2}[-\/.]\d{4}/.test(v.trim())) return null;
+    const m = v.toUpperCase().match(new RegExp("^\\W*(?:(" + REAT_CODES + "|[A-Z]{2,5})[\\s\\-:.Nº°]*)?(\\d{4,14}(?:[-\\/]\\d{1,4})?)\\s*(?:[(\\-·]\\s*(" + REAT_CODES + ")\\)?)?$"));
+    return m ? { code:m[1] || m[3] || "", num:m[2] } : null;
+  },
+  fecha(v){ const m = v.match(/\d{1,2}[-\/.]\d{1,2}[-\/.]\d{4}|\d{4}-\d{2}-\d{2}/); return m ? m[0] : null; }
+};
+const REAT_DATES = ["validez", "aprobacion", "matriculacion", "adscripcion"];
+const reatValid = (k, v) => k === "nif" || k === "matricula" || k === "aut" ? !!REAT_VALUE[k](v) : REAT_DATES.includes(k) ? !!REAT_VALUE.fecha(v) : k === "cp" ? /^\d{5}$/.test(v.trim()) : k === "telefono" ? /^\+?\d{9,14}$/.test(v.replace(/[\s.\-()]/g, "")) : /[\p{L}\p{N}]/u.test(v);
+const reatShaped = k => ["nif", "matricula", "aut", "cp", "telefono"].includes(k) || REAT_DATES.includes(k);
+
+// La web de REAT copia cada etiqueta unida a su valor, sin separador («NIFB00000000NombreEMPRESA…»).
+// Se separan por el cambio de «Etiqueta» a VALOR; solo actúa en líneas que llegan así.
+const REAT_GLUED = (() => {
+  const known = ["Autorizaci[oó]n\\s+(?:de\\s+transporte\\s+)?[A-Z]{2,5}\\s*-\\s*\\d{4,14}", "Datos\\s+(?:de\\s+la\\s+|del?\\s+)?(?:titular|empresa|gestor|autorizaci[oó]n|veh[ií]culos?(?:\\/s)?)",
+    "(?:NIF|CIF|NIE|DNI)(?:\\s*\\/\\s*(?:NIF|CIF|NIE|DNI))*(?=\\s*:?\\s*(?:\\*{2,}|[A-Z]?-?\\d{7}|[A-Z\\d]\\*{2,}))",
+    "Nombre\\s+y\\s+apellidos(?:\\s*(?:\\/|o)\\s*[Rr]az[oó]n\\s+[Ss]ocial)?", "Nombre\\s*(?:\\/|o)\\s*[Rr]az[oó]n\\s+[Ss]ocial", "Nombre(?:\\s+del\\s+(?:titular|gestor))?", "Raz[oó]n\\s+[Ss]ocial", "Denominaci[oó]n(?:\\s+social)?", "Titular",
+    "Tipo\\s+de\\s+(?:empresa|titular|persona|veh[ií]culo|autorizaci[oó]n)", "Forma\\s+jur[ií]dica", "Clase(?:\\s+de\\s+autorizaci[oó]n)?",
+    "Domicilio(?:\\s+(?:del\\s+establecimiento|del\\s+titular|social|fiscal))?", "Direcci[oó]n", "C[oó]digo\\s+[Pp]ostal", "Localidad(?:\\s*\\/\\s*Provincia)?", "Municipio(?:\\s*\\/\\s*Provincia)?", "Poblaci[oó]n", "Provincia", "Tel[eé]fono",
+    "(?:N[º°]|N[uú]mero)\\.?\\s*(?:de\\s+)?(?:la\\s+)?[Aa]utorizaci[oó]n", "Autorizaci[oó]n", "Matr[ií]cula", "(?:F\\.|Fecha)\\s*(?:de\\s+)?[A-Za-zóá]*[a-zóá]", "Validez", "Observaciones", "Estado", "Situaci[oó]n", "[AÁ]mbito", "Gestor(?:\\s+de\\s+transporte)?"];
+  const other = "\\p{Lu}\\p{Ll}{2,}(?:\\s\\p{Ll}[\\p{Ll}\\/.]*)*";
+  return { known:new RegExp("(?:" + known.join("|") + ")(?!\\p{Ll})", "yu"), other:new RegExp("(?:" + other + ")(?=[\\p{Lu}\\d*])", "yu") };
+})();
+function unglueReat(line){
+  const hits = [], at = (re, p) => { re.lastIndex = p; const m = re.exec(line); return m ? m[0] : ""; };
+  for (let p = 0; p < line.length; p++) {
+    let t = at(REAT_GLUED.known, p), known = true;
+    if (!t) { t = at(REAT_GLUED.other, p); known = false; const prev = hits[hits.length - 1]; if (!t || (prev && prev.end === p) || at(REAT_GLUED.known, p + t.length)) { continue; } }
+    hits.push({ p, end:p + t.length, known }); p += t.length - 1;
+  }
+  const glued = hits.filter(h => h.known && /[\p{Lu}\d*]/u.test(line[h.end] || ""));
+  if (!glued.length || (glued.length < 2 && glued[0].p !== 0)) return line;
+  const use = hits.filter(h => h.p === 0 || !h.known || /^(?:Datos\s|Autorizaci[oó]n\s.*\d$)/.test(line.slice(h.p, h.end)) || h.end === line.length || /\S/.test(line[h.end]) || /\S/.test(line[h.p - 1]));
+  let out = "", pos = 0;
+  use.forEach(h => { out += line.slice(pos, h.p) + "\n" + line.slice(h.p, h.end) + (h.known ? "" : ":") + "\n"; pos = h.end; });
+  return (out + line.slice(pos)).replace(/\n\s*:\s*/g, ":\n");
+}
+
+function parseReat(t, plate){
+  let clean = String(t || "").normalize("NFC").replace(/\r\n?|[\u2028\u2029\v\f]/g, "\n").replace(/[\u00a0\u1680\u2000-\u200a\u202f\u205f\u3000]/g, " ")
+    .replace(/[\u200B-\u200F\u2060\uFEFF\u00AD]/g, "").replace(/[\u2010-\u2015\u2212]/g, "-").replace(/：/g, ":");
+  clean = clean.split("\n").map(x => unglueReat(x)).join("\n").replace(/\b(C|AV|AVDA|PZ|PL|CTRA)\s*\/\s*\\\s*/gi, "$1/ ");
+  // Descarta el formulario de búsqueda si se copió la página completa.
+  const start = reatFold(clean).search(/datos del titular/);
+  if (start > 0 && /tipo de consulta/.test(reatFold(clean.slice(0, start)))) clean = clean.slice(start);
+
+  const labelAt = (f, p) => { let best = null; for (const [k, re] of REAT_LABELS) { re.lastIndex = p; const m = re.exec(f); if (m && m[0] && (!best || m[0].length > best.len)) best = { key:k, len:m[0].length }; } return best; };
+  const bareLabel = s => { const f = reatFold(s).replace(/\s*(?:\(\*\))?\s*[:=]?\s*$/, ""), l = labelAt(f, 0); return l && l.len === f.replace(/\.$/, "").length || l && l.len === f.length ? l.key : null; };
+  const heading = s => {
+    const f = reatFold(s).replace(/[:.]\s*$/, "").trim();
+    if (/^(?:datos (?:del? |de la )?)(?:gestor|competencia|consejero)[^:\d]{0,40}$/.test(f)) return { section:"gestor" };
+    if (/^datos\b[^:\d]{0,40}$/.test(f) || /^vehiculos?(?:\/s)?(?: adscritos?)?$/.test(f)) return { section:/vehiculo/.test(f) ? "vehiculo" : /titular|empresa/.test(f) ? "titular" : "autorizacion" };
+    const m = s.toUpperCase().match(new RegExp("^(?:AUTORIZACI[OÓ]N(?:ES)?\\s+(?:DE\\s+TRANSPORTE\\s+)?([A-Z]{2,5})|(" + REAT_CODES + "))\\s*(?:N[º°.]*)?[\\s\\-:·]*(\\d{4,14}(?:[-\\/]\\d{1,4})?)\\.?$"));
+    return m ? { section:"autorizacion", aut:{ code:m[1] || m[2], num:m[3] } } : null;
+  };
+
+  /* 1 · Texto → secuencia de etiquetas, valores y encabezados */
+  const tokens = [], last = () => tokens[tokens.length - 1];
+  const pushValue = v => { v = v.trim(); if (v && !REAT_UI.test(reatFold(v))) tokens.push({ type:"value", text:v }); };
+  function pushText(cell){
+    cell = cell.trim(); if (!cell) return;
+    const f = reatFold(cell), hits = [];
+    for (let p = 0; p < f.length; p++) {
+      if (p && /[a-z0-9]/.test(f[p - 1])) continue;
+      const l = labelAt(f, p); if (!l) continue;
+      const raw = cell.slice(p, p + l.len), after = cell.slice(p + l.len).match(/^\s*(?:\(\*\))?\s*[:=]\s*/);
+      hits.push({ p, end:p + l.len + (after ? after[0].length : 0), key:l.key, raw, colon:!!after, title:/^\p{Lu}\p{Ll}|^F\.? |^N[º°]/u.test(raw) || l.key === "nif" });
+      p += l.len - 1;
     }
-    // Label followed by a value separated by a single space.
-    const n=norm(lines[i]);
-    const match=[...lookup.keys()].sort((a,b)=>b.length-a.length).find(a=>a.length>3&&n.startsWith(a+" "));
-    if(match){const words=match.split(" ").length;add(lookup.get(match),lines[i].split(/\s+/).slice(words).join(" "));}
+    const inHead = p => { const m = cell.slice(p).match(new RegExp("^autorizaci[oó]n\\s+(?:de\\s+transporte\\s+)?(?:[A-Z]{2,5})\\s*-\\s*\\d{4,14}", "i")); return m ? m[0] : null; };
+    const flat = hits.filter(h => h.title || h.colon).length >= 3;
+    const use = hits.filter(h => {
+      if (h.colon) return true;
+      if (h.p) return flat && h.title;
+      const rest = cell.slice(h.end).trim();
+      if (!rest) return true;
+      if (flat && h.title) return true;
+      const own = rest.split(/\s{2,}/)[0];
+      if (reatShaped(h.key)) return reatValid(h.key, own);
+      if (/[\s\/]/.test(h.raw.trim())) return true;
+      if (reatFold(h.raw) === "empresa") return false;
+      const wait = last() && last().type === "label";
+      return !wait || (h.title && !/\p{Ll}/u.test(rest));
+    });
+    let pos = 0;
+    const chunk = s => {
+      // En texto aplanado los encabezados quedan dentro del valor anterior.
+      const re = /datos\s+(?:del?\s+)?(?:titular|gestor|veh[ií]culos?(?:\/s)?)|autorizaci[oó]n\s+(?:de\s+transporte\s+)?[a-z]{2,5}\s*-\s*\d{4,14}/gi;
+      let i = 0, m; while (flat && (m = re.exec(s))) { pushValue(s.slice(i, m.index)); const h = heading(m[0]); if (h) tokens.push({ type:"heading", ...h }); i = m.index + m[0].length; }
+      pushValue(s.slice(i));
+    };
+    use.filter(h => !(flat && !h.colon && inHead(h.p))).forEach(h => { chunk(cell.slice(pos, h.p)); tokens.push({ type:"label", key:h.key }); pos = h.end; });
+    const tail = cell.slice(pos);
+    if (!use.length && !flat && /^[^\d:]{3,40}:\s*\S/.test(tail) && !(last() && last().type === "label" && last().key === "domicilio")) { tokens.push({ type:"label", key:"otro" }); pushValue(tail.replace(/^[^:]*:/, "")); return; }
+    chunk(tail);
   }
-  const out={nif:"",aut:"",titular:"",matricula:"",domicilio:"",clase:"",warnings:[],values};
-  for(const k of Object.keys(out).filter(k=>typeof out[k]==="string")){
-    const candidates=[...new Set((values[k]||[]).map(v=>k==='nif'||k==='matricula'?normalize(k,v):v))];
-    if(candidates.length===1)out[k]=candidates[0];
-    if(candidates.length>1)out.warnings.push("Varios valores de "+k+": "+candidates.join(" · ")+". Seleccione manualmente el correcto.");
+  const lines = clean.split("\n").filter(x => x.trim());
+  const split = x => /\t|\|/.test(x) ? x.replace(/^\s*\|/, "").replace(/\|\s*$/, "").split(/\t|\|/).map(c => c.trim()) : x.trim().split(/ {2,}/);
+  for (let i = 0; i < lines.length; i++) {
+    const cells = split(lines[i]), h = heading(lines[i].trim());
+    if (h && !(h.aut && last() && last().type === "label" && last().key === "aut")) { tokens.push({ type:"heading", ...h }); continue; }
+    const keys = cells.map(c => c ? bareLabel(c) : null), known = keys.filter(Boolean).length;
+    if (known >= 2 && known / cells.length > .6 && cells.every((c, n) => keys[n] || !/\d/.test(c))) {
+      const data = [];
+      for (let j = i + 1; j < lines.length; j++) { const r = split(lines[j]); if (r.length < 2 || r.length > cells.length || r.length < cells.length - 1 || r.some(c => c && bareLabel(c)) || heading(lines[j].trim())) break; data.push(r); }
+      if (data.length) { data.forEach(r => tokens.push({ type:"row", pairs:keys.map((k, n) => [k, r[n] || ""]).filter(p => p[0] && p[1]) })); i += data.length; continue; }
+    }
+    cells.forEach(c => { const ch = c && cells.length > 1 ? heading(c) : null; if (ch) tokens.push({ type:"heading", ...ch }); else pushText(c); });
   }
-  if(!values.nif){const ids=[...new Set((clean.toUpperCase().match(/\b(?:[ABCDEFGHJNPQRSUVW][ -]*\d{7}[ -]*[0-9A-J]|\d{8}[ -]*[A-Z]|[XYZ][ -]*\d{7}[ -]*[A-Z])\b/g)||[]).map(v=>normalize('nif',v)))];if(ids.length===1)out.nif=ids[0];else if(ids.length>1)out.warnings.push("Hay varios identificadores fiscales. No se ha seleccionado ninguno.");}
-  if(out.nif&&!/^(?:[A-Z]\d{7}[0-9A-Z]|\d{8}[A-Z])$/.test(out.nif)){out.warnings.push("El identificador fiscal no tiene un formato reconocido; revíselo.");}
-  if(!out.aut&&!values.aut){const m=clean.match(/\b(?:MDP|MDL|MPC|VDE|VPC|VTC|VD|OT)[ -]*\d{3,12}\b/gi)||[];if(new Set(m).size===1)out.aut=m[0];}
-  if(!out.titular)out.warnings.push("No se ha identificado un titular único. Puede completarlo manualmente.");
+
+  /* 2 · Secuencia → titular, gestor y bloques de autorización */
+  const holder = { nif:[], partial:[], titular:[], domicilio:[], tipoEmpresa:[], localidad:[], municipio:[], provincia:[], cp:[], telefono:[] }, gestor = [], blocks = [];
+  let section = "", block = null;
+  const newBlock = () => { block = { aut:null, tipo:"", clase:"", domicilio:"", validez:"", aprobacion:"", estado:"", ambito:"", observaciones:"", cp:"", municipio:"", provincia:"", localidad:"", vehicles:[] }; blocks.push(block); return block; };
+  const uniqPush = (a, v) => { if (v && !a.includes(v)) a.push(v); };
+  function setAut(a){ if (!block || (block.aut && block.aut.num !== a.num)) { block = blocks.find(b => b.aut && b.aut.num === a.num) || newBlock(); } if (!block.aut) block.aut = a; else if (!block.aut.code) block.aut.code = a.code; }
+  function add(k, v){
+    v = v.replace(/\s+/g, " ").trim(); if (!v || k === "otro" || !reatValid(k, v)) return;
+    if (k === "gestor") { section = "gestor"; uniqPush(gestor, v); return; }
+    if (section === "gestor" && ["nif", "titular", "tipo", "clase", "validez", "estado", "domicilio"].includes(k)) { if (k === "titular") uniqPush(gestor, v); return; }
+    if (k === "nif") { const n = REAT_VALUE.nif(v); uniqPush(n.full ? holder.nif : holder.partial, n.full || n.partial); return; }
+    if (k === "titular") {
+      const m = v.match(/^\(?([A-Z]-?\d{7}-?[0-9A-Z]|\d{8}-?[A-Z])\)?\s*[-,:·]?\s+(.+)$/i) || (v.match(/^(.+?)\s*[-,(·]\s*([A-Z]-?\d{7}-?[0-9A-Z]|\d{8}-?[A-Z])\)?$/i) || []).map((x, i, a) => i ? a[3 - i] : x);
+      if (m && m.length) { uniqPush(holder.nif, normalize("nif", m[1])); v = m[2].trim(); }
+      uniqPush(holder.titular, v); return;
+    }
+    if (k === "telefono") { if (section !== "gestor") uniqPush(holder.telefono, normalize("telefono", v)); return; }
+    if (k === "tipoEmpresa") { uniqPush(holder.tipoEmpresa, v); return; }
+    if (k === "aut") { setAut(REAT_VALUE.aut(v)); return; }
+    if (k === "matricula") { const m = REAT_VALUE.matricula(v), b = block || newBlock(); m.list.forEach(p => { if (!b.vehicles.some(x => x.plate === p)) b.vehicles.push({ plate:p, type:m.type }); }); return; }
+    if (["matriculacion", "adscripcion", "tipoVehiculo"].includes(k)) { const x = block && block.vehicles[block.vehicles.length - 1]; if (x) x[k === "tipoVehiculo" ? "type" : k] = k === "tipoVehiculo" ? v : REAT_VALUE.fecha(v); return; }
+    if (k in holder && (section === "titular" || (!block && k !== "domicilio"))) { uniqPush(holder[k], v); return; }
+    if (REAT_DATES.includes(k)) v = REAT_VALUE.fecha(v);
+    const b = block || newBlock();
+    if (b[k] && b[k] !== v && ["tipo", "clase"].includes(k)) { newBlock()[k] = v; return; }
+    if (!b[k]) b[k] = v;
+  }
+  for (let i = 0; i < tokens.length; i++) {
+    const tk = tokens[i];
+    if (tk.type === "heading") { section = tk.section; if (tk.aut) setAut(tk.aut); continue; }
+    if (tk.type === "row") { const a = tk.pairs.find(p => p[0] === "aut" && REAT_VALUE.aut(p[1])); if (a) add("aut", a[1]); tk.pairs.forEach(p => { if (p !== a) add(p[0], p[1]); }); continue; }
+    if (tk.type !== "label") continue;
+    const keys = []; while (tokens[i] && tokens[i].type === "label") keys.push(tokens[i++].key);
+    const vals = []; while (tokens[i] && tokens[i].type === "value") vals.push(tokens[i++].text);
+    i--;
+    if (keys.includes("gestor") && keys.length > 1 && keys[0] === "gestor") { section = "gestor"; keys.shift(); }
+    const n = keys.length;
+    if (!vals.length) continue;
+    if (n === 1) {
+      if (keys[0] === "matricula") vals.forEach(v => add("matricula", v));
+      else if (keys[0] === "domicilio" && vals[1] && /^\d{5}\b/.test(vals[1])) add("domicilio", vals[0] + ", " + vals[1]);
+      else add(keys[0], vals[0]);
+    } else if (vals.length >= n && vals.length % n === 0 && keys.every((k, x) => !reatShaped(k) || reatValid(k, vals[x]))) {
+      vals.forEach((v, x) => add(keys[x % n], v));
+    } else if (reatValid(keys[n - 1], vals[0]) && (vals.length === 1 || reatShaped(keys[n - 1]))) {
+      add(keys[n - 1], vals[0]); // las etiquetas anteriores venían vacías
+    } else keys.filter(reatShaped).forEach(k => { const v = vals.find(x => reatValid(k, x)); if (v) add(k, v); });
+  }
+
+  /* 3 · Selección y normalización */
+  const out = { nif:"", nifParcial:"", aut:"", titular:"", matricula:"", domicilio:"", clase:"", telefono:"", warnings:[], candidates:{}, extra:{}, noResult:false };
+  const up = clean.toUpperCase(), q = plate ? plainPlate(plate) : "";
+  const plates = [...new Set(blocks.flatMap(b => b.vehicles.map(v => v.plate)))];
+  if (!plates.length) { const free = [...new Set([...up.matchAll(PLATE_G)].map(m => plainPlate(m[0])))]; plates.push(...free); }
+  if (!holder.nif.length && !holder.partial.length && !gestor.length) [...new Set((up.match(/(?<![A-Z0-9])(?:[ABCDEFGHJNPQRSUVW][ -]?\d{7}[ -]?[0-9A-J]|\d{8}[ -]?[A-Z]|[XYZ][ -]?\d{7}[ -]?[A-Z])(?![A-Z0-9])/g) || []).map(v => normalize("nif", v)))].forEach(v => holder.nif.push(v));
+  if (!blocks.some(b => b.aut)) { const m = [...up.matchAll(new RegExp("(?<![A-Z0-9])(" + REAT_CODES + ")[ -]*(\\d{4,14})(?!\\d)", "g"))], nums = [...new Set(m.map(x => x[2]))]; if (nums.length === 1) (blocks[0] || newBlock()).aut = { code:m[0][1], num:nums[0] }; }
+  const address = b => {
+    let d = b.domicilio, loc = "";
+    const m = d.match(/^(\d{5})\s*[-,]\s*(.+?)\s+[-,]\s+(.+)$/); if (m) return m[1] + " " + m[2] + " (" + m[3] + ")";
+    let mu = b.municipio, pr = b.provincia;
+    if (b.localidad) { const p = b.localidad.split(/\s*[·\/]\s*|\s+-\s+/); mu = mu || p[0]; pr = pr || p[1] || ""; }
+    loc = [b.cp, mu].filter(Boolean).join(" ") + (pr ? (mu || b.cp ? " (" + pr + ")" : pr) : "");
+    return [d, loc].filter(Boolean).join(", ");
+  };
+  const first = Object.fromEntries(["domicilio", "cp", "municipio", "provincia", "localidad"].map(k => [k, holder[k][0] || ""]));
+  const autText = b => b.aut ? b.aut.code + b.aut.num : "";
+  const clase = b => { const c = b.clase || (b.aut && b.aut.code) || ""; return b.tipo ? (c && !b.tipo.toUpperCase().includes(c.toUpperCase()) ? c + " · " + b.tipo : b.tipo) : c; };
+  const blocksOfPlate = q ? blocks.filter(b => b.vehicles.some(v => v.plate === q)) : [];
+  const pool = blocksOfPlate.length ? blocksOfPlate : blocks;
+  const sel = pool.length === 1 ? pool[0] : null;
+  const names = { titular:"titular", nif:"NIF", aut:"autorización", matricula:"matrícula", domicilio:"domicilio", clase:"clase", telefono:"teléfono" };
+  const choose = (k, list) => { list = [...new Set(list.filter(Boolean))]; if (list.length === 1) out[k] = list[0]; else if (list.length > 1) { out.candidates[k] = list; out.warnings.push("Hay " + list.length + " valores de " + names[k] + ". Elija el que corresponda."); } };
+  choose("titular", holder.titular); choose("nif", holder.nif);
+  if (q && plates.includes(q)) out.matricula = q; else choose("matricula", plates);
+  if (q && plates.length && !plates.includes(q)) out.warnings.push("La matrícula del expediente (" + q + ") no aparece en el texto pegado. Compruebe que es la consulta correcta.");
+  choose("aut", pool.map(autText)); choose("clase", pool.map(clase));
+  const addr = pool.map(address).filter(Boolean); choose("telefono", holder.telefono);
+  const own = first.domicilio ? address(first) : ""; choose("domicilio", own ? [own] : addr.length ? addr : [address(first)]);
+  if (!out.nif && holder.partial.length === 1) { out.nifParcial = holder.partial[0]; out.warnings.push("REAT muestra el NIF parcialmente oculto (" + out.nifParcial + "). Se registra como parcial; no se usa como identificador completo."); }
+  if (out.nif) { const a = analyzeNif(out.nif); if (a && a[0] !== "ok") out.warnings.push("NIF " + out.nif + ": " + a[1] + "."); }
+  out.noResult = !out.titular && !out.candidates.titular && !blocks.some(b => b.aut) && /no (?:se )?(?:han?|existen?|hay|consta\w*|encontr\w*)[^\n]{0,60}(?:encontrad|resultado|dato|registro|autorizaci|vehiculo|inform)|sin resultados/.test(reatFold(clean));
+  if (out.noResult) out.warnings = ["El texto indica que REAT no devuelve resultados. Puede registrar la consulta como negativa."];
+  else if (!out.titular && !out.candidates.titular) out.warnings.push("No se ha identificado el titular. Complételo manualmente.");
+  const ex = (k, v) => { if (v) out.extra[k] = v; };
+  ex("Tipo de empresa", holder.tipoEmpresa[0]); if (!own) ex("Localidad del titular", address({ ...first, domicilio:"" }));
+  if (own && addr.length) ex("Domicilio del establecimiento", [...new Set(addr)].filter(x => x !== own).join(" · "));
+  if (sel) { ex("Estado", sel.estado); ex("Ámbito", sel.ambito); ex("Aprobación", sel.aprobacion); ex("Validez", sel.validez); ex("Observaciones", sel.observaciones); const v = sel.vehicles.find(x => x.plate === out.matricula); if (v) { ex("Tipo de vehículo", v.type); ex("Matriculación", v.matriculacion); ex("Adscripción", v.adscripcion); } }
+  ex("Gestor de transporte", gestor.join(" · "));
+  if (blocks.length > 1) ex("Autorizaciones en la ficha", blocks.filter(b => b.aut).map(autText).join(", "));
+  if (plates.length > 1) ex("Vehículos en la ficha (" + plates.length + ")", plates.join(", "));
+  if (!out.noResult && out.titular && !blocks.some(b => b.aut || b.vehicles.length)) out.warnings.push("El texto solo contiene los datos del titular. Si la ficha muestra autorización y vehículos, cópielos también.");
+  out.values = { titular:holder.titular, nif:holder.nif, nifParcial:holder.partial, gestor, autorizaciones:blocks };
   return out;
 }
 let parsedRaw="", parsedResult=null;
+const REAT_MAP = { pTitular:"titular", pNif:"nif", pAut:"aut", pMatricula:"matricula", pDomicilio:"domicilio", pClase:"clase", pTelefono:"telefono" };
+// Compara un NIF parcialmente oculto con el completo que ya conste en el expediente.
+function nifMatches(partial, full){
+  if (partial.length === full.length) return [...partial].every((c, i) => c === "*" || c === full[i]);
+  return partial.split(/\*+/).filter(Boolean).every(s => full.includes(s));
+}
 function reviewReat(){
   const t=$("reatPaste").value;if(!t.trim()){toast("Pegue primero el resultado de REAT.");return false;}
-  parsedResult=parseReat(t);parsedRaw=t;
-  const map={pTitular:'titular',pNif:'nif',pAut:'aut',pMatricula:'matricula',pDomicilio:'domicilio',pClase:'clase'};
-  Object.entries(map).forEach(([id,k])=>$(id).value=parsedResult[k]);
-  $("parseStatus").textContent="Revise los campos antes de confirmar. La extracción no verifica el contenido del registro.\n"+(parsedResult.warnings.join("\n")||"Campos reconocidos. Compruebe su correspondencia con la ficha original.");
+  parsedResult=parseReat(t, F.matricula.value);parsedRaw=t;
+  const r=parsedResult, known=normalize("nif",F.nif.value), notes=r.warnings.slice();
+  if(r.nifParcial&&known)notes.push(nifMatches(r.nifParcial,known)?"El NIF del expediente ("+known+") es compatible con el parcial de REAT; se conserva.":"ATENCIÓN: el NIF del expediente ("+known+") no coincide con el parcial de REAT. Verifique si es otro titular.");
+  Object.entries(REAT_MAP).forEach(([id,k])=>{
+    const input=$(id);input.value=r[k];input.placeholder=k==="nif"&&r.nifParcial?"Parcial: "+r.nifParcial:"";
+    input.parentNode.querySelectorAll(".pick").forEach(x=>x.remove());
+    const list=r.candidates[k];if(!list)return;
+    const box=el("div","pick row");list.slice(0,30).forEach(v=>{const b=el("button","btn ghost sm",v);b.type="button";b.addEventListener("click",()=>{input.value=v;if(k==="matricula"){pickPlate(v);}});box.append(b);});
+    input.parentNode.append(box);
+  });
+  const extra=Object.entries(r.extra).map(([k,v])=>k+": "+v).join("\n");
+  $("parseExtra").textContent=extra?"Otros datos de la ficha (se incluirán en el informe)\n"+extra:"";$("parseExtra").style.display=extra?"":"none";
+  $("parseStatus").textContent="Revise los campos antes de confirmar. La extracción no verifica el contenido del registro.\n"+(notes.join("\n")||"Campos reconocidos. Compruebe su correspondencia con la ficha original.");
   $("parsed").classList.add("show");return true;
+}
+// Al elegir una matrícula se vuelve a analizar para tomar la autorización a la que está adscrita.
+function pickPlate(v){
+  const r=parseReat(parsedRaw,v);parsedResult=r;
+  [["pMatricula","matricula"],["pAut","aut"],["pDomicilio","domicilio"],["pClase","clase"]].forEach(([id,k])=>{if(r[k])$(id).value=r[k];});
+  const extra=Object.entries(r.extra).map(([k,x])=>k+": "+x).join("\n");$("parseExtra").textContent=extra?"Otros datos de la ficha (se incluirán en el informe)\n"+extra:"";$("parseExtra").style.display=extra?"":"none";
 }
 function commitReat(){
   const raw=$("reatPaste").value;
   if(!raw.trim()){toast("Pegue un resultado REAT.");return false;}
   if(raw!==parsedRaw){reviewReat();toast("El texto ha cambiado. Revise los nuevos datos y confirme de nuevo.");return false;}
-  const mapping={pTitular:'nombre',pNif:'nif',pAut:'autorizacion',pMatricula:'matricula',pDomicilio:'domicilio'};
+  const mapping={pTitular:'nombre',pNif:'nif',pAut:'autorizacion',pMatricula:'matricula',pDomicilio:'domicilio',pTelefono:'telefono'}, r=parsedResult;
+  const typed=$("pNif").value.trim();if(typed.includes("*")){toast("El NIF contiene asteriscos: déjelo vacío o escriba el completo.");$("pNif").focus();return false;}
   const changes=Object.entries(mapping).filter(([id,k])=>$(id).value.trim()&&F[k].value.trim()&&normalize(k,F[k].value)!==normalize(k,$(id).value));
   if(changes.length&&!confirm("Se sustituirán estos identificadores del expediente: "+changes.map(([,k])=>k).join(", ")+". ¿Continuar?"))return false;
-  Object.entries(mapping).forEach(([id,k])=>{if($(id).value.trim())F[k].value=$(id).value.trim()});
+  const queried=normalize("matricula",F.matricula.value)||normalize("nif",F.nif.value);
+  Object.entries(mapping).forEach(([id,k])=>{if($(id).value.trim())F[k].value=normalize(k,$(id).value)});
   state.fields=getFields();
-  const summary=Object.entries(mapping).map(([id,k])=>k+": "+($(id).value.trim()||"No identificado")).join("\n")+"\nClase: "+($("pClase").value.trim()||"No identificada");
-  state.entries.push({id:newId(),source:"REAT",key:true,ts:Date.now(),query:state.fields.matricula||state.fields.nif||"",url:SOURCES[0].url,text:"Datos revisados por el usuario a partir del texto pegado.\n"+summary,raw,extraction:parsedResult.values});
+  const val=(id,k)=>k?normalize(k,$(id).value):$(id).value.trim();
+  const rows=[["Titular",val("pTitular","nombre")],["NIF / CIF",val("pNif","nif")||(r.nifParcial?r.nifParcial+" (parcialmente oculto en REAT)":"")],["Autorización",val("pAut","autorizacion")],["Clase",val("pClase")],["Matrícula",val("pMatricula","matricula")],["Domicilio",val("pDomicilio","domicilio")],["Teléfono",val("pTelefono","telefono")]].map(([k,v])=>[k,v||"No identificado"]);
+  const negative=r.noResult&&!["pTitular","pNif","pAut","pDomicilio","pClase"].some(id=>$(id).value.trim());
+  const text=negative?"Consulta sin resultados en REAT según el texto pegado.":"Datos revisados por el usuario a partir del texto pegado.\n"+[...rows,...Object.entries(r.extra)].map(([k,v])=>k+": "+v).join("\n");
+  state.entries.push({id:newId(),source:"REAT",key:!negative,ts:Date.now(),query:queried||state.fields.matricula||state.fields.nif||"",url:SOURCES[0].url,text,raw,extraction:r.values});
   $("reatPaste").value="";parsedRaw="";parsedResult=null;$("parsed").classList.remove("show");save();renderAll();toast("Consulta registrada con el texto original completo.");return true;
 }
 function readyReport(){
@@ -872,14 +1109,22 @@ FIELD_IDS.forEach(k => F[k].addEventListener("input", () => {
   state.fields = getFields(); save();
   renderAnalysis(); renderSources(); renderChain(); renderDorks();
 }));
+let copyWarned = "";
 $("reatGo").addEventListener("click", e => {
   const m = getFields().matricula;
   if (!m) { e.preventDefault(); toast("Introduzca primero la matrícula."); F.matricula.focus(); return; }
-  copyNow(m); toast("Matrícula " + m + " copiada. Péguela en REAT.");
+  if (!copyNow(m, true) && copyWarned !== m) {
+    e.preventDefault(); copyWarned = m; F.matricula.focus(); F.matricula.select();
+    toast("El navegador no permite copiar. Copie la matrícula seleccionada y pulse de nuevo para abrir REAT."); return;
+  }
+  if (copyWarned !== m) toast("Matrícula " + m + " copiada. Péguela en REAT.");
   addTrace("apertura", "REAT", m);
 });
 $("reatGo").href = SOURCES[0].url;
+F.matricula.addEventListener("keydown", e => { if (e.key === "Enter") { e.preventDefault(); $("reatGo").click(); } });
 $("parseBtn").addEventListener("click",reviewReat);
+let reatTimer=0;
+$("reatPaste").addEventListener("input",()=>{clearTimeout(reatTimer);reatTimer=setTimeout(()=>{const v=$("reatPaste").value;if(!v.trim()){$("parsed").classList.remove("show");return;}if(v!==parsedRaw&&v.trim().length>=20)reviewReat();},120);});
 $("applyParsed").addEventListener("click",commitReat);
 $("reatReport").addEventListener("click",()=>{if(commitReat())previewReport()});
 $("previewReport").addEventListener("click",previewReport);
