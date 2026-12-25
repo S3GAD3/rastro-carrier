@@ -4,7 +4,7 @@ Herramienta web local del Kit RASTRO para ordenar consultas OSINT abiertas relac
 
 Enlace: https://s3gad3.github.io/rastro-carrier/
 
-> **Importante:** es una ayuda de investigación. No sustituye consultas institucionales, diligencias, certificaciones registrales ni la conservación de evidencias originales. Verifique cada dato en su fuente y documente la fecha, el método y las limitaciones de la consulta.
+> **Importante:** es una ayuda de investigación. No sustituye las consultas por canales oficiales, las certificaciones registrales ni la conservación de las evidencias originales. Verifique cada dato en su fuente y documente la fecha, el método y las limitaciones de la consulta.
 
 ## Funciones
 
@@ -40,7 +40,7 @@ La guía ampliada está en [`docs/USO.md`](docs/USO.md). Las instrucciones para 
 - La página no incorpora API, analítica, telemetría ni backend. No envía datos automáticamente a un servidor.
 - Los expedientes se guardan en `localStorage` del navegador, **sin cifrar**. Cualquier persona con acceso al mismo perfil del navegador podría verlos.
 - Al abrir un portal, mapa, buscador o servicio externo, el identificador puede transmitirse a ese tercero, especialmente cuando forma parte de la URL. La herramienta avisa de este comportamiento en pantalla.
-- Los informes y copias JSON pueden contener datos personales, identificadores y notas de investigación. Guárdelos y compártalos según las normas de su unidad.
+- Los informes y copias JSON pueden contener datos personales, identificadores y notas de investigación. Guárdelos y compártalos según las normas de su organización y la normativa de protección de datos.
 - Use un perfil de navegador y dispositivo adecuados, evite datos reales en pruebas o capturas de GitHub y elimine del navegador los expedientes cuando proceda.
 
 ## Alcance y límites
